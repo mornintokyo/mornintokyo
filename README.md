@@ -1,18 +1,18 @@
-<!-- ==================== BANNER ==================== -->
+<!-- ==================== HEADER BANNER ==================== -->
 <div align="center">
-  <img src="./kora-banner.png" width="100%" alt="Kora Banner" />
+  <img src="./Без%20имени.png" width="100%" alt="Kora Banner" />
 </div>
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 <div align="center">
   <a href="https://github.com/mornintokyo">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=D8B4FE&center=true&vCenter=true&width=720&lines=Building+Kora+%E2%80%94+modern+apps+from+UI+to+core.;React+%2B+TypeScript+%2B+Python+%2B+C%2B%2B+%2B+C%23.;Turning+ideas+into+fast%2C+cozy+%26+clean+code.;Always+learning.+Always+shipping." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=D8B4FE&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Bohdan+(mornintokyo)+%F0%9F%91%8B;Creator+%26+Developer+of+Kora;React+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+C%2B%2B+%E2%80%A2+C%23;Building+fast%2C+clean+%26+cozy+software." alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
-<!-- ==================== BADGES ==================== -->
+<!-- ==================== TOP BADGES ==================== -->
 <div align="center">
   <a href="https://www.linkedin.com/in/bohdan-hrapeniuk-91b4a630b">
     <img src="https://img.shields.io/badge/LinkedIn-2a144a?style=for-the-badge&logo=linkedin&logoColor=d8b4fe" alt="LinkedIn" />
@@ -20,25 +20,29 @@
   <a href="https://github.com/mornintokyo">
     <img src="https://img.shields.io/badge/GitHub-mornintokyo-140b24?style=for-the-badge&logo=github&logoColor=d8b4fe" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=mornintokyo&style=for-the-badge&color=2a144a&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mornintokyo&style=for-the-badge&color=4c1d95&label=VIEWS" alt="Profile views" />
 </div>
 
 <br/>
 
----
+<!-- ==================== ANIMATED DIVIDER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:140b24,50:a78bfa,100:140b24&height=3" width="100%" />
+</div>
+
+<br/>
 
 <!-- ==================== ABOUT ME ==================== -->
 ## `01` — About Me
 
 ```yaml
-developer: Bohdan Hrapeniuk (mornintokyo)
-role: Developer & Creator of Kora
-stack:
-  frontend: [React, TypeScript, HTML5, CSS3]
-  backend_and_tools: [Python]
-  systems_and_core: [C++, C#]
-interests:
-  - Kora Ecosystem & Interactive Interfaces
+name: Bohdan Hrapeniuk (mornintokyo)
+role: Full-Stack & Systems Developer
+flagship_project: Kora
+location: Ukraine
+focus:
+  - Modern Web UI & Interactive Apps
+  - Backend Services, APIs & Automation
+  - Performance-Critical Modules & Systems
   - Networking, Linux & Cybersecurity
-  - Clean Architecture & Performance
 motto: "Build clean. Optimize deeply. Ship constantly."
