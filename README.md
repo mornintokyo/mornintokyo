@@ -1,55 +1,79 @@
-# Kora
+ <div align="center">
 
-<p align="center">
-  <strong>A new way to connect, communicate, and build communities.</strong>
-</p>
+MORNINGTOKYO
 
-<p align="center">
-  <em>Built with passion. Designed for people.</em>
-</p>
+FOUNDER OF KORA · DEVELOPER
 
----
+BUILD • INNOVATE • CREATE
 
-## About
+GitHub · LinkedIn
 
-**Kora** is an independent messaging platform currently in development.
+</div>
 
-The goal is to create a modern communication space where people can connect, build communities, and communicate in a clean and intuitive environment.
+⸻
 
-Kora is being developed with a focus on simplicity, usability, and community-driven features.
+ABOUT ME
 
-## Vision
+I’m Bohdan — an independent founder and developer.
 
-I started Kora with one idea: build something of my own.
+I build digital products, explore technology and turn ideas into reality.
 
-The project aims to bring together the essential elements of a modern communication platform:
+* Founder & Creator of Kora
+* Independent Developer
+* Interested in software engineering and networking
+* Focused on learning, building and improving
 
-- **Messaging** — a comfortable communication experience.
-- **Communities** — spaces where people can connect around shared interests.
-- **Support Center** — accessible help and user support.
-- **Moderation** — tools designed to help keep communities safe.
-- **User Experience** — a clean, modern, and intuitive interface.
+⸻
 
-## Development
+CURRENTLY BUILDING
 
-Kora is an ongoing independent project. Features and architecture are evolving as development progresses.
+KORA
 
-My focus is on building a solid foundation before expanding the platform.
+Connect without limits.
 
-## Project Status
+An independent communication platform designed to bring people and communities together.
 
-<code>IN DEVELOPMENT</code>
+Core vision:
 
-Kora is not finished yet. New features, improvements, and changes are part of the journey.
+* Modern messaging
+* Communities
+* Support Center
+* Moderation systems
+* Clean and modern user experience
 
-## Developer
+⸻
 
-Created and developed independently by **Bohdan Hrapeniuk**.
+SELECTED PROJECTS
 
-I believe in learning by building, solving real problems, and turning ideas into working products.
+PROJECT	DESCRIPTION
+SubnetCalc	Network calculator
+NetworChecker	Network utility
+NetworChecker 2.0	Network project
+PortChecker	Port checking utility
 
----
+⸻
 
-<p align="center">
-  <strong>Kora — Connect without limits.</strong>
-</p>
+TECH STACK
+
+⸻
+
+GITHUB STATISTICS
+
+⸻
+
+MY PHILOSOPHY
+
+Build something meaningful.
+One commit at a time.
+
+⸻
+
+<div align="center">
+
+KORA
+
+CONNECT WITHOUT LIMITS.
+
+Made by MORNINGTOKYO.
+
+</div>
