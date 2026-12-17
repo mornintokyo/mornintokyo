@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="./Без%20имени.png" width="100%" alt="Kora Banner" />
+<img src="https://raw.githubusercontent.com/mornintokyo/mornintokyo/main/%D0%91%D0%B5%D0%B7%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8.png" width="100%" alt="Kora Banner" />
 
 <br/>
 
